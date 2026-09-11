@@ -12,20 +12,15 @@ The mandate was designed around a USD 120 million multi-asset portfolio with lon
 
 The project covers five core areas of institutional portfolio management:
 
-1. Investment Policy & Governance  
-   Defined return objectives, risk tolerance, liquidity requirements, ESG restrictions, allocation limits, rebalancing rules, and performance benchmarks.
+1. Investment Policy & Governance: Defined return objectives, risk tolerance, liquidity requirements, ESG restrictions, allocation limits, rebalancing rules, and performance benchmarks.
 
-2. Strategic Asset Allocation  
-   Developed a diversified allocation across U.S. and international equities, fixed income, emerging markets, real assets, and commodities using long-term Capital Market Expectations.
+2. Strategic Asset Allocation: Developed a diversified allocation across U.S. and international equities, fixed income, emerging markets, real assets, and commodities using long-term Capital Market Expectations.
 
-3. Portfolio Construction & Optimization  
-   Applied the Black–Litterman framework to translate market expectations and investment views into ETF-level portfolio weights while respecting IPS constraints.
+3. Portfolio Construction & Optimization: Applied the Black–Litterman framework to translate market expectations and investment views into ETF-level portfolio weights while respecting IPS constraints.
 
-4. Risk & Currency Management  
-   Managed portfolio volatility, concentration, liquidity, drawdown, and foreign-exchange exposure, including a dedicated hedging strategy for the Sub-Saharan Africa allocation.
+4. Risk & Currency Management: Managed portfolio volatility, concentration, liquidity, drawdown, and foreign-exchange exposure, including a dedicated hedging strategy for the Sub-Saharan Africa allocation.
 
-5. Performance Management  
-   Evaluated portfolio returns against a Composite Market Index using risk-adjusted metrics, performance attribution, monthly monitoring, rebalancing analysis, and IPS compliance review.
+5. Performance Management: Evaluated portfolio returns against a Composite Market Index using risk-adjusted metrics, performance attribution, monthly monitoring, rebalancing analysis, and IPS compliance review.
 
 ## 3. Investment Framework
 
@@ -63,10 +58,13 @@ Portfolio Management · Asset Allocation · Black–Litterman Optimization · ET
 ## 6. Repository
 
 1. Investment Policy Statement  
-   Investment mandate, objectives, constraints, asset allocation, and governance framework.
+   - Investment mandate, objectives, constraints, strategic asset allocation, risk limits, and governance framework.
 
-2. Portfolio Strategy & Performance Report  
-   Portfolio construction, optimization, FX hedging, performance attribution, monitoring, and compliance analysis.
+2. Portfolio Optimization Model  
+   - Black–Litterman portfolio construction, Capital Market Expectations, constrained asset allocation, ETF weighting, scenario analysis, and portfolio risk-return optimization.
+
+3. Portfolio Strategy & Performance Report  
+   - Portfolio implementation, FX hedging, performance attribution, benchmark evaluation, rebalancing, monitoring, and IPS compliance analysis.
 
 ## 7. Disclaimer
 
