@@ -1,6 +1,6 @@
-# 1. Institutional Multi-Asset Portfolio Management
+# Institutional Multi-Asset Portfolio Management: Portfolio Construction, Optimization, Risk Management & Performance Analysis
 
-## 2. Overview
+## 1. Overview
 
 This project presents a case-based institutional portfolio management framework developed for the Aurora Foundation for Global Development under the Black Alpha Capital mandate.
 
@@ -8,7 +8,7 @@ The project covers the full investment management cycle — from defining the In
 
 The mandate was designed around a USD 120 million multi-asset portfolio with long-term capital preservation, sustainable growth, liquidity, ESG, and spending requirements.
 
-## 3. Project Scope
+## 2. Project Scope
 
 The project covers five core areas of institutional portfolio management:
 
@@ -27,7 +27,7 @@ The project covers five core areas of institutional portfolio management:
 5. Performance Management  
    Evaluated portfolio returns against a Composite Market Index using risk-adjusted metrics, performance attribution, monthly monitoring, rebalancing analysis, and IPS compliance review.
 
-## 4. Investment Framework
+## 3. Investment Framework
 
 Key portfolio constraints included:
 
@@ -43,7 +43,7 @@ Key portfolio constraints included:
 
 The portfolio was primarily implemented through liquid ETFs to maintain diversification, transparency, and execution efficiency.
 
-## 5. Key Results
+## 4. Key Results
 
 | Metric | Portfolio | Benchmark |
 |---|---:|---:|
@@ -56,11 +56,11 @@ The portfolio generated approximately 13.66 percentage points of outperformance 
 
 Portfolio NAV increased to approximately USD 153.35 million, with performance primarily supported by U.S. equity selection and real-asset exposure.
 
-## 6. Key Skills Demonstrated
+## 5. Key Skills Demonstrated
 
 Portfolio Management · Asset Allocation · Black–Litterman Optimization · ETF Portfolio Construction · Risk Management · FX Hedging · Performance Attribution · Benchmarking · Rebalancing · ESG Investing · Investment Policy Statement
 
-## 7. Repository
+## 6. Repository
 
 1. Investment Policy Statement  
    Investment mandate, objectives, constraints, asset allocation, and governance framework.
@@ -68,6 +68,6 @@ Portfolio Management · Asset Allocation · Black–Litterman Optimization · ET
 2. Portfolio Strategy & Performance Report  
    Portfolio construction, optimization, FX hedging, performance attribution, monitoring, and compliance analysis.
 
-## 8. Disclaimer
+## 7. Disclaimer
 
 This repository is an academic investment management project developed for educational and analytical purposes and does not constitute investment advice.
