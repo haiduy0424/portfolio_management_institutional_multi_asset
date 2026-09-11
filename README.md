@@ -8,6 +8,8 @@ The project covers the full investment management cycle — from defining the In
 
 The mandate was designed around a USD 120 million multi-asset portfolio with long-term capital preservation, sustainable growth, liquidity, ESG, and spending requirements.
 
+This project was completed as part of the [Portfolio Management] (https://qldt.ftu.edu.vn/dtu406-quan-tri-danh-muc-dau-tu-portfolio-management/) course at Foreign Trade University, HCMC (FTU2), where it received a Midterm grade of 9.0/10.0.
+
 ## 2. Project Scope
 
 The project covers five core areas of institutional portfolio management:
