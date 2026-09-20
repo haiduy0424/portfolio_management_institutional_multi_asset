@@ -14,15 +14,15 @@ This project was completed as part of the [Portfolio Management] (https://qldt.f
 
 The project covers five core areas of institutional portfolio management:
 
-1. Investment Policy & Governance: Defined return objectives, risk tolerance, liquidity requirements, ESG restrictions, allocation limits, rebalancing rules, and performance benchmarks.
+1. **Investment Policy & Governance**: Define return objectives, risk tolerance, liquidity requirements, ESG restrictions, allocation limits, rebalancing rules, and performance benchmarks.
 
-2. Strategic Asset Allocation: Developed a diversified allocation across U.S. and international equities, fixed income, emerging markets, real assets, and commodities using long-term Capital Market Expectations.
+2. **Strategic Asset Allocation**: Develop a diversified allocation across U.S. and international equities, fixed income, emerging markets, real assets, and commodities using long-term Capital Market Expectations.
 
-3. Portfolio Construction & Optimization: Applied the Black–Litterman framework to translate market expectations and investment views into ETF-level portfolio weights while respecting IPS constraints.
+3. **Portfolio Construction & Optimization**: Apply the Black–Litterman framework to translate market expectations and investment views into ETF-level portfolio weights while following IPS constraints.
 
-4. Risk & Currency Management: Managed portfolio volatility, concentration, liquidity, drawdown, and foreign-exchange exposure, including a dedicated hedging strategy for the Sub-Saharan Africa allocation.
+4. **Risk & Currency Management**: Manage portfolio volatility, concentration, liquidity, drawdown, and foreign-exchange exposure, including a dedicated hedging strategy for the Sub-Saharan Africa allocation.
 
-5. Performance Management: Evaluated portfolio returns against a Composite Market Index using risk-adjusted metrics, performance attribution, monthly monitoring, rebalancing analysis, and IPS compliance review.
+5. **Performance Management**: Evaluate portfolio returns against a Composite Market Index using risk-adjusted metrics, performance attribution, monthly monitoring, rebalancing analysis, and IPS compliance review.
 
 ## 3. Investment Framework
 
@@ -49,13 +49,13 @@ The portfolio was primarily implemented through liquid ETFs to maintain diversif
 | Sharpe Ratio | 1.89 | 0.72 |
 | Treynor Ratio | 0.22 | 0.09 |
 
-The portfolio generated approximately 13.66 percentage points of outperformance while maintaining slightly lower realized volatility than the benchmark.
+* The portfolio generated approximately 13.66 percentage points of outperformance while maintaining slightly lower realized volatility than the benchmark.
 
-Portfolio NAV increased to approximately USD 153.35 million, with performance primarily supported by U.S. equity selection and real-asset exposure.
+* Portfolio NAV increased to approximately USD 153.35 million, with performance primarily supported by U.S. equity selection and real-asset exposure.
 
 ## 5. Key Skills Demonstrated
 
-Portfolio Management · Asset Allocation · Black–Litterman Optimization · ETF Portfolio Construction · Risk Management · FX Hedging · Performance Attribution · Benchmarking · Rebalancing · ESG Investing · Investment Policy Statement
+`Portfolio Management` · `Asset Allocation` · `Black–Litterman Model Optimization` · `ETF Portfolio Construction` · `Risk Management` · `FX Hedging` · `Performance Attribution` · `Benchmarking` · `Rebalancing` · `ESG Investing` · `Investment Policy Statement`
 
 ## 6. Repository
 
