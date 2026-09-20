@@ -68,6 +68,6 @@ The portfolio was primarily implemented through liquid ETFs to maintain diversif
 3. Portfolio Strategy & Performance Report  
    - Portfolio implementation, FX hedging, performance attribution, benchmark evaluation, rebalancing, monitoring, and IPS compliance analysis.
 
-## 7. Disclaimer
+## Disclaimer
 
 This repository is an academic investment management project developed for educational and analytical purposes and does not constitute investment advice.
